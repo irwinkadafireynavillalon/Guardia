@@ -1,0 +1,67 @@
+{
+  "modelFamily": "Gemma",
+  "version": "4.0",
+  "defaultPackage": "gemma-4-nano-1.1gb",
+  "packages": [
+    {
+      "id": "gemma-4-micro-450mb",
+      "name": "Gemma 4 Micro (Ultra-Ligero)",
+      "sizeMB": 450,
+      "parameters": "1.2B-q2_k",
+      "quantization": "2-bit/3-bit quantized",
+      "recommendedFor": "Dispositivos móviles de gama de entrada o memoria muy limitada",
+      "downloadUrl": "/models/gemma4-micro-450mb.bin",
+      "offlineReady": true
+    },
+    {
+      "id": "gemma-4-nano-1.1gb",
+      "name": "Gemma 4 Nano (Balanceado)",
+      "sizeMB": 1100,
+      "parameters": "2.2B-q4_k_m",
+      "quantization": "4-bit quantized",
+      "recommendedFor": "Uso diario en móvil o PC local. Máxima velocidad y buen razonamiento",
+      "downloadUrl": "/models/gemma4-nano-1.1gb.bin",
+      "offlineReady": true
+    },
+    {
+      "id": "gemma-4-lite-1.5gb",
+      "name": "Gemma 4 Lite (Potencia Completa)",
+      "sizeMB": 1500,
+      "parameters": "2.8B-q4_k_m",
+      "quantization": "4-bit high-precision",
+      "recommendedFor": "Mejor capacidad de análisis de riesgos complejos y razonamiento extendido",
+      "downloadUrl": "/models/gemma4-lite-1.5gb.bin",
+      "offlineReady": true
+    }
+  ],
+  "localhostServer": {
+    "supportedRuntimes": [
+      {
+        "id": "webgpu-wasm",
+        "name": "In-Browser WebAssembly / WebGPU (Sin Servidor Externo)",
+        "defaultUrl": "in-browser-wasm",
+        "description": "Corre directo en la PWA / navegador usando el procesador gráfico del celular sin instalar nada extra."
+      },
+      {
+        "id": "ollama",
+        "name": "Ollama Localhost Server",
+        "defaultUrl": "http://localhost:11434",
+        "description": "Servidor nativo ejecutándose en Termux / PC en el puerto 11434 sin requerir API key."
+      },
+      {
+        "id": "llamacpp",
+        "name": "llama.cpp / LocalAI HTTP Server",
+        "defaultUrl": "http://127.0.0.1:8080",
+        "description": "Servidor binario ultraliviano C++ en el puerto 8080."
+      }
+    ]
+  },
+  "cloudEngine": {
+    "provider": "Google Cloud",
+    "service": "Vertex AI / Cloud Run Container",
+    "endpoint": "https://gemma-orchestrator.googlecloud.internal/v1",
+    "allocatedStorageQuotaGB": 10
+  },
+  "rulesEnforced": 9,
+  "protocol": "Alpha Transparency Protocol"
+}

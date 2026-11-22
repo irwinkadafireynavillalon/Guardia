@@ -1,0 +1,8 @@
+{
+  "name": "Remix Guardian Alpha",
+  "description": "An AI companion providing loyal protection, honest guidance, and private, secure assistance tailored exclusively to your personal needs.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

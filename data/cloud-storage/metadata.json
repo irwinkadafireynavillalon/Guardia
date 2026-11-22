@@ -1,0 +1,20 @@
+{
+  "files": [
+    {
+      "id": "gemma-weights-init",
+      "name": "gemma-4-lite-q4_k_m.bin",
+      "sizeBytes": 1939865600,
+      "mimeType": "application/octet-stream",
+      "category": "gemma_weights",
+      "uploadedAt": "2026-10-09T00:35:00.000Z"
+    },
+    {
+      "id": "vault-backup-init",
+      "name": "vault-initial-rules-snapshot.json",
+      "sizeBytes": 12480,
+      "mimeType": "application/json",
+      "category": "vault_backup",
+      "uploadedAt": "2026-10-09T00:35:10.000Z"
+    }
+  ]
+}
